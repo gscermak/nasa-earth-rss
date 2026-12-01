@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:55:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:33:14 +0000</lastBuildDate>
+    <item>
+      <title>Alpenglow Bathes Himalayas in Gold</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Alpenglow Bathes Himalayas in Gold"&gt;&lt;p&gt;Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+    </item>
     <item>
       <title>Shivelyuch Socked In</title>
       <link>https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/</link>
@@ -46,14 +54,6 @@
       <pubDate>Mon, 23 Nov 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Laser Focus at the Top of the World"&gt;&lt;p&gt;A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape, has debuted in Svalbard, Norway.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
-    </item>
-    <item>
-      <title>The Stormy Southwest Pacific</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/</guid>
-      <pubDate>Fri, 20 Nov 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="The Stormy Southwest Pacific"&gt;&lt;p&gt;Tropical Cyclone Xavier launched the basin’s storm season with a bang.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
     </item>
   </channel>
 </rss>
