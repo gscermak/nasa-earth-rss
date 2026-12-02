@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:01:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:44:42 +0000</lastBuildDate>
+    <item>
+      <title>Nor’easter Churns Atlantic Waters</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/</guid>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Nor’easter Churns Atlantic Waters"&gt;&lt;p&gt;Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+    </item>
     <item>
       <title>Alpenglow Bathes Himalayas in Gold</title>
       <link>https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/</link>
@@ -46,14 +54,6 @@
       <pubDate>Tue, 24 Nov 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima%E2%80%99s-beach/iwojima_oli2_20261111_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Eruption Extends Iwo Jima’s Beach"&gt;&lt;p&gt;A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima%E2%80%99s-beach/iwojima_oli2_20261111_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
-    </item>
-    <item>
-      <title>Laser Focus at the Top of the World</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/</guid>
-      <pubDate>Mon, 23 Nov 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Laser Focus at the Top of the World"&gt;&lt;p&gt;A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape, has debuted in Svalbard, Norway.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
     </item>
   </channel>
 </rss>
