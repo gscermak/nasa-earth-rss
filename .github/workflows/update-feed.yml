@@ -11,8 +11,8 @@ name: Update NASA Earth Observatory RSS
 
 on:
   schedule:
-    # Daily at 12:00 UTC (4 AM PST / 5 AM PDT)
-    - cron: "0 12 * * *"
+    # Daily at 12:17 UTC (4:17 AM PST / 5:17 AM PDT)
+    - cron: "17 12 * * *"
 
   # Allow manual execution from GitHub Actions.
   workflow_dispatch:
