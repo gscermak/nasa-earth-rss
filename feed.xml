@@ -6,7 +6,23 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:44:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:31:08 +0000</lastBuildDate>
+    <item>
+      <title>America’s First Homestead Claim</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="America’s First Homestead Claim"&gt;&lt;p&gt;The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+    </item>
+    <item>
+      <title>Shades of Autumn and Winter in Japan</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/</guid>
+      <pubDate>Wed, 02 Dec 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Shades of Autumn and Winter in Japan"&gt;&lt;p&gt;Early-season snowfall topped mountains whose slopes were still tinged with fall color.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+    </item>
     <item>
       <title>Nor’easter Churns Atlantic Waters</title>
       <link>https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/</link>
@@ -38,22 +54,6 @@
       <pubDate>Thu, 26 Nov 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Seeking Refuge on Resolution Island"&gt;&lt;p&gt;New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
-    </item>
-    <item>
-      <title>Georgia’s Pecan Belt</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/georgia%E2%80%99s-pecan-belt/georgiapecans_oli_20261023_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Georgia’s Pecan Belt"&gt;&lt;p&gt;Since an early-1900s planting boom, orchards along the Flint River in southwest Georgia have become a center of U.S. pecan production.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/georgia%E2%80%99s-pecan-belt/georgiapecans_oli_20261023_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
-    </item>
-    <item>
-      <title>Eruption Extends Iwo Jima’s Beach</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/</guid>
-      <pubDate>Tue, 24 Nov 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima%E2%80%99s-beach/iwojima_oli2_20261111_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Eruption Extends Iwo Jima’s Beach"&gt;&lt;p&gt;A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima%E2%80%99s-beach/iwojima_oli2_20261111_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
     </item>
   </channel>
 </rss>
