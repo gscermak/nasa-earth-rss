@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:31:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:26:23 +0000</lastBuildDate>
+    <item>
+      <title>Major Storm Soaks Southern California</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/</guid>
+      <pubDate>Fri, 04 Dec 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Major Storm Soaks Southern California"&gt;&lt;p&gt;A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+    </item>
     <item>
       <title>America’s First Homestead Claim</title>
       <link>https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/</link>
@@ -46,14 +54,6 @@
       <pubDate>Fri, 27 Nov 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Shivelyuch Socked In"&gt;&lt;p&gt;A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
-    </item>
-    <item>
-      <title>Seeking Refuge on Resolution Island</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/</guid>
-      <pubDate>Thu, 26 Nov 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Seeking Refuge on Resolution Island"&gt;&lt;p&gt;New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
     </item>
   </channel>
 </rss>
