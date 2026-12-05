@@ -6,54 +6,54 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:26:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:54:50 +0000</lastBuildDate>
     <item>
       <title>Major Storm Soaks Southern California</title>
       <link>https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/</link>
       <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/</guid>
       <pubDate>Fri, 04 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Major Storm Soaks Southern California"&gt;&lt;p&gt;A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Major Storm Soaks Southern California"&gt;&lt;p&gt;A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
     <item>
       <title>America’s First Homestead Claim</title>
       <link>https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/</link>
       <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/</guid>
       <pubDate>Thu, 03 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="America’s First Homestead Claim"&gt;&lt;p&gt;The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="America’s First Homestead Claim"&gt;&lt;p&gt;The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&amp;h=480&amp;fit=clip" />
     </item>
     <item>
       <title>Shades of Autumn and Winter in Japan</title>
       <link>https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/</link>
       <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/</guid>
       <pubDate>Wed, 02 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Shades of Autumn and Winter in Japan"&gt;&lt;p&gt;Early-season snowfall topped mountains whose slopes were still tinged with fall color.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Shades of Autumn and Winter in Japan"&gt;&lt;p&gt;Early-season snowfall topped mountains whose slopes were still tinged with fall color.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
     <item>
       <title>Nor’easter Churns Atlantic Waters</title>
       <link>https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/</link>
       <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/</guid>
       <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Nor’easter Churns Atlantic Waters"&gt;&lt;p&gt;Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Nor’easter Churns Atlantic Waters"&gt;&lt;p&gt;Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
     <item>
       <title>Alpenglow Bathes Himalayas in Gold</title>
       <link>https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/</link>
       <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/</guid>
       <pubDate>Mon, 30 Nov 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Alpenglow Bathes Himalayas in Gold"&gt;&lt;p&gt;Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Alpenglow Bathes Himalayas in Gold"&gt;&lt;p&gt;Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
     <item>
       <title>Shivelyuch Socked In</title>
       <link>https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/</link>
       <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/</guid>
       <pubDate>Fri, 27 Nov 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Shivelyuch Socked In"&gt;&lt;p&gt;A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" />
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Shivelyuch Socked In"&gt;&lt;p&gt;A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
   </channel>
 </rss>
