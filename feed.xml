@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:26:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:59:24 +0000</lastBuildDate>
+    <item>
+      <title>A Greener Anatahan</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/</guid>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="A Greener Anatahan"&gt;&lt;p&gt;More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&amp;h=480&amp;fit=clip" />
+    </item>
     <item>
       <title>Major Storm Soaks Southern California</title>
       <link>https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/</link>
@@ -46,14 +54,6 @@
       <pubDate>Mon, 30 Nov 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Alpenglow Bathes Himalayas in Gold"&gt;&lt;p&gt;Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
-    </item>
-    <item>
-      <title>Shivelyuch Socked In</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/</guid>
-      <pubDate>Fri, 27 Nov 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Shivelyuch Socked In"&gt;&lt;p&gt;A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
   </channel>
 </rss>
