@@ -12,7 +12,7 @@ name: Update NASA Earth Observatory RSS
 on:
   schedule:
     # Execute every 6 hours for improved reliability
-    - cron: "17 */6 * * *"
+    - cron: "20 11,17 * * *"
 
   # Allow manual execution from GitHub Actions.
   workflow_dispatch:
