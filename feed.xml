@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:42:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:33:36 +0000</lastBuildDate>
+    <item>
+      <title>Hunting for Hidden Fires in the Amazon</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Hunting for Hidden Fires in the Amazon"&gt;&lt;p&gt;NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
+    </item>
     <item>
       <title>December 2026 Satellite Puzzler</title>
       <link>https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/</link>
@@ -46,14 +54,6 @@
       <pubDate>Thu, 03 Dec 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="America’s First Homestead Claim"&gt;&lt;p&gt;The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&amp;h=480&amp;fit=clip" />
-    </item>
-    <item>
-      <title>Shades of Autumn and Winter in Japan</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/</guid>
-      <pubDate>Wed, 02 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Shades of Autumn and Winter in Japan"&gt;&lt;p&gt;Early-season snowfall topped mountains whose slopes were still tinged with fall color.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
   </channel>
 </rss>
