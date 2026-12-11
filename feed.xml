@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:33:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:28:45 +0000</lastBuildDate>
+    <item>
+      <title>A Wet Turnaround for the Four Corners</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="A Wet Turnaround for the Four Corners"&gt;&lt;p&gt;Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
+    </item>
     <item>
       <title>Hunting for Hidden Fires in the Amazon</title>
       <link>https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/</link>
@@ -14,14 +22,6 @@
       <pubDate>Wed, 09 Dec 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Hunting for Hidden Fires in the Amazon"&gt;&lt;p&gt;NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
-    </item>
-    <item>
-      <title>December 2026 Satellite Puzzler</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/</guid>
-      <pubDate>Tue, 08 Dec 2026 22:08:54 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=982&amp;amp;h=1024&amp;amp;fit=clip" alt="December 2026 Satellite Puzzler"&gt;&lt;p&gt;Your challenge is to tell us the location of the satellite image and why it is interesting.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=982&amp;h=1024&amp;fit=clip" />
     </item>
     <item>
       <title>Flooding Along the Saint Johns River</title>
