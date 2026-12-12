@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:28:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:18:15 +0000</lastBuildDate>
+    <item>
+      <title>Twin Cyclones, Opposite Spin</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="Twin Cyclones, Opposite Spin"&gt;&lt;p&gt;Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&amp;h=480&amp;fit=clip" />
+    </item>
     <item>
       <title>A Wet Turnaround for the Four Corners</title>
       <link>https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/</link>
@@ -46,14 +54,6 @@
       <pubDate>Fri, 04 Dec 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Major Storm Soaks Southern California"&gt;&lt;p&gt;A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
-    </item>
-    <item>
-      <title>America’s First Homestead Claim</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/</guid>
-      <pubDate>Thu, 03 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="America’s First Homestead Claim"&gt;&lt;p&gt;The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&amp;h=480&amp;fit=clip" />
     </item>
   </channel>
 </rss>
