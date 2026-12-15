@@ -6,7 +6,23 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:31:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:44:13 +0000</lastBuildDate>
+    <item>
+      <title>Many Shades of Lake Magadi</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Many Shades of Lake Magadi"&gt;&lt;p&gt;The hypersaline lake in southern Kenya displays various pinks, greens, and reds.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
+    </item>
+    <item>
+      <title>Record Heat in California’s Coastal Waters</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/</guid>
+      <pubDate>Mon, 14 Dec 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Record Heat in California’s Coastal Waters"&gt;&lt;p&gt;El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
+    </item>
     <item>
       <title>Twin Cyclones, Opposite Spin</title>
       <link>https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/</link>
@@ -38,22 +54,6 @@
       <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="Flooding Along the Saint Johns River"&gt;&lt;p&gt;Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&amp;h=480&amp;fit=clip" />
-    </item>
-    <item>
-      <title>A Greener Anatahan</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/</guid>
-      <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="A Greener Anatahan"&gt;&lt;p&gt;More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&amp;h=480&amp;fit=clip" />
-    </item>
-    <item>
-      <title>Major Storm Soaks Southern California</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/</guid>
-      <pubDate>Fri, 04 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Major Storm Soaks Southern California"&gt;&lt;p&gt;A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
   </channel>
 </rss>
