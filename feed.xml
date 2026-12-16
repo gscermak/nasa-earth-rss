@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:04:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:19:53 +0000</lastBuildDate>
+    <item>
+      <title>Aqua Satellite Eyes Punjab Fires</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="Aqua Satellite Eyes Punjab Fires"&gt;&lt;p&gt;The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&amp;h=480&amp;fit=clip" />
+    </item>
     <item>
       <title>Many Shades of Lake Magadi</title>
       <link>https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/</link>
@@ -46,14 +54,6 @@
       <pubDate>Wed, 09 Dec 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Hunting for Hidden Fires in the Amazon"&gt;&lt;p&gt;NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
-    </item>
-    <item>
-      <title>Flooding Along the Saint Johns River</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="Flooding Along the Saint Johns River"&gt;&lt;p&gt;Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&amp;h=480&amp;fit=clip" />
     </item>
   </channel>
 </rss>
