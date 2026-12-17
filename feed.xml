@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:19:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:14:25 +0000</lastBuildDate>
+    <item>
+      <title>Terra’s Parting Shot</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Terra’s Parting Shot"&gt;&lt;p&gt;The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
+    </item>
     <item>
       <title>Aqua Satellite Eyes Punjab Fires</title>
       <link>https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/</link>
@@ -46,14 +54,6 @@
       <pubDate>Thu, 10 Dec 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="A Wet Turnaround for the Four Corners"&gt;&lt;p&gt;Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
-    </item>
-    <item>
-      <title>Hunting for Hidden Fires in the Amazon</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/</guid>
-      <pubDate>Wed, 09 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Hunting for Hidden Fires in the Amazon"&gt;&lt;p&gt;NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
   </channel>
 </rss>
