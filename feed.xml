@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:49:00 +0000</lastBuildDate>
+    <item>
+      <title>A Gold View of the Blue Planet</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/</guid>
+      <pubDate>Fri, 18 Dec 2026 05:01:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="A Gold View of the Blue Planet"&gt;&lt;p&gt;After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?w=720&amp;h=480&amp;fit=clip" />
+    </item>
     <item>
       <title>Terra’s Parting Shot</title>
       <link>https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/</link>
@@ -46,14 +54,6 @@
       <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="Twin Cyclones, Opposite Spin"&gt;&lt;p&gt;Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&amp;h=480&amp;fit=clip" />
-    </item>
-    <item>
-      <title>A Wet Turnaround for the Four Corners</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/</guid>
-      <pubDate>Thu, 10 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="A Wet Turnaround for the Four Corners"&gt;&lt;p&gt;Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
   </channel>
 </rss>
