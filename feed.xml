@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:33:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:54:56 +0000</lastBuildDate>
+    <item>
+      <title>Counting Down to 2027: Three</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="Counting Down to 2027: Three"&gt;&lt;p&gt;The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=720&amp;h=480&amp;fit=clip" />
+    </item>
     <item>
       <title>Counting Down to 2027: Four</title>
       <link>https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/</link>
@@ -46,14 +54,6 @@
       <pubDate>Tue, 15 Dec 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Many Shades of Lake Magadi"&gt;&lt;p&gt;The hypersaline lake in southern Kenya displays various pinks, greens, and reds.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
-    </item>
-    <item>
-      <title>Record Heat in California’s Coastal Waters</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/</guid>
-      <pubDate>Mon, 14 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Record Heat in California’s Coastal Waters"&gt;&lt;p&gt;El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
   </channel>
 </rss>
