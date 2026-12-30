@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:54:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:02:55 +0000</lastBuildDate>
+    <item>
+      <title>Counting Down to 2027: Two</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="Counting Down to 2027: Two"&gt;&lt;p&gt;A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=720&amp;h=480&amp;fit=clip" />
+    </item>
     <item>
       <title>Counting Down to 2027: Three</title>
       <link>https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/</link>
@@ -46,14 +54,6 @@
       <pubDate>Wed, 16 Dec 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="Aqua Satellite Eyes Punjab Fires"&gt;&lt;p&gt;The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&amp;h=480&amp;fit=clip" />
-    </item>
-    <item>
-      <title>Many Shades of Lake Magadi</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/</guid>
-      <pubDate>Tue, 15 Dec 2026 05:01:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Many Shades of Lake Magadi"&gt;&lt;p&gt;The hypersaline lake in southern Kenya displays various pinks, greens, and reds.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
   </channel>
 </rss>
