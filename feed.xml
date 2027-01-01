@@ -6,7 +6,15 @@
     <atom:link href="https://gscermak.github.io/nasa-earth-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>The 6 most recent NASA Earth Observatory Images of the Day.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:51:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:53:46 +0000</lastBuildDate>
+    <item>
+      <title>2027 and Still Counting</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="2027 and Still Counting"&gt;&lt;p&gt;Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.&lt;/p&gt;</description>
+      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
+    </item>
     <item>
       <title>Counting Down to 2027: One</title>
       <link>https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/</link>
@@ -46,14 +54,6 @@
       <pubDate>Fri, 18 Dec 2026 05:01:00 +0000</pubDate>
       <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?w=720&amp;amp;h=480&amp;amp;fit=clip" alt="A Gold View of the Blue Planet"&gt;&lt;p&gt;After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.&lt;/p&gt;</description>
       <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_ir_20261109_th.jpg?w=720&amp;h=480&amp;fit=clip" />
-    </item>
-    <item>
-      <title>Terra’s Parting Shot</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/</guid>
-      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
-      <description>&lt;img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1024&amp;amp;h=682&amp;amp;fit=clip" alt="Terra’s Parting Shot"&gt;&lt;p&gt;The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.&lt;/p&gt;</description>
-      <media:thumbnail url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1024&amp;h=682&amp;fit=clip" />
     </item>
   </channel>
 </rss>
